@@ -1,5 +1,8 @@
 # LearnFlow
 
+![LearnFlow · Project House](assets/project-house-hero.svg)
+
+
 <img src="public/assets/learnflow-logo.jpg" alt="LearnFlow logo" width="260">
 
 LearnFlow is a local MiniMax M3 powered learning app. It lets you enter any subject, expand a recursive topic tree, select the branches that matter, and generate a structured HTML research report that can be viewed in the app or printed to PDF.
