@@ -1,6 +1,6 @@
 # LearnFlow
 
-![LearnFlow · Project House](assets/project-house-hero.svg)
+![LearnFlow · Project House](assets/project-house-research-hero.webp)
 
 
 <img src="public/assets/learnflow-logo.jpg" alt="LearnFlow logo" width="260">
